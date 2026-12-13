@@ -1,10 +1,24 @@
 # NLSI Exclusive Logbook — Release Notes Index
 
-This file is the top-level release index. The detailed release summaries are maintained in [`docs/RELEASE_HISTORY.md`](docs/RELEASE_HISTORY.md), and official release assets are published on [GitHub Releases](https://github.com/Christian-0777/nabski_logistics/releases).
+This file is the top-level release index. Official release assets, when published, are available from [GitHub Releases](https://github.com/Christian-0777/nabski_logistics/releases).
 
 ## Current working-tree release
 
-### v2.5 Beta
+### v2.6 Beta
+
+- Migrates the production SCS telemetry plugin to SCS Telemetry SDK 1.17 for both supported architectures.
+- Removes the route-card ETA and reports per-stop actual-time punctuality in full game-minute deltas across midnight, weekday, and multi-day crossings.
+- Adds a `FROM — [Origin City]` row above `STOP 1` in the passenger-service Time Table without renumbering stops or moving passenger counts.
+- Renders `SCHEDULED ARRIVAL` / `SCHEDULED DEPARTURE` as `Weekday - HH:MM | -20 mins`, `+20 mins`, or `On time`.
+- Records a chronological event history inside each `.nlsi` job record with deduplication and restart persistence.
+- Publishes ferry, train, toll, completion/cancellation, and refuel events; refuel detection uses the existing fuel telemetry.
+- Lists the active job's events in a scrollable Dashboard SUMMARY card.
+- Updates application and production plugin metadata to FileVersion `2.6.0.0` / ProductVersion `2.6 Beta`.
+- Packages the x64 dashboard, x64/x86 production plugins, required Qt runtime files, and managed-file manifest.
+
+This is a working-tree Beta summary. It does not by itself confirm that a compiled installer or downloadable release asset has been published.
+
+### v2.5 Beta (previous working-tree release)
 
 - Renders bus game time as `Weekday - HH:MM` in the Dashboard route card and the Completed passenger-service Time Table, using the SCS in-game minute counter only.
 - Removes the Profile banner, avatar, downloaded profile images, Task History, and rank progression.
@@ -13,8 +27,6 @@ This file is the top-level release index. The detailed release summaries are mai
 - Updates application and production plugin metadata to FileVersion `2.5.0.0` / ProductVersion `2.5 Beta`.
 - Packages the x64 dashboard, x64/x86 production plugins, required Qt runtime files, and managed-file manifest.
 
-See [v2.5 Beta release notes](docs/RELEASE-NOTES-v2.5-beta.md) and [installation notes](docs/INSTALLATION-v2.5-beta.md). This working-tree build is not represented as a published GitHub release.
-
 ### v2.3 Beta (previous working-tree release)
 
 - Clears all current-job dashboard fields when no active job remains, without removing completed records or XP.
@@ -22,8 +34,6 @@ See [v2.5 Beta release notes](docs/RELEASE-NOTES-v2.5-beta.md) and [installation
 - Removes PDF export and its now-exclusive report-generation helper.
 - Updates application and production plugin metadata to FileVersion `2.3.0.0` / ProductVersion `2.3 Beta`.
 - Packages the x64 dashboard, x64/x86 production plugins, required Qt runtime files, and managed-file manifest.
-
-See [v2.3 Beta release notes](docs/RELEASE-NOTES-v2.3-beta.md) and [installation notes](docs/INSTALLATION-v2.3-beta.md). This working-tree build is not represented as a published GitHub release.
 
 ## Latest verified published release
 
@@ -44,7 +54,7 @@ See [v2.3 Beta release notes](docs/RELEASE-NOTES-v2.3-beta.md) and [installation
 - Updates application, plugin, and installer version metadata to 1.9.4.0 / 1.9.4 Beta.
 - Adds a release pipeline for x64 and x86 plugin builds, Qt runtime deployment, and the matching Qt 6.12 WebP image-format plugin.
 
-See [v1.9.4 Beta release notes](docs/RELEASE-NOTES-v1.9.4-beta.md) and [installation notes](docs/INSTALLATION-v1.9.4-beta.md). This candidate is not identified as a published GitHub release by this documentation.
+This candidate is not identified as a published GitHub release by the available documentation.
 
 ## v1.9.5 Beta candidate
 
@@ -99,8 +109,6 @@ This candidate is not identified as a published GitHub release.
 | 1.7.4 Beta | Preferences, encrypted DPAPI profile storage, centralized display conversions, PDF reporting. |
 | 1.7.3 Beta | Telemetry provider stability, active-job field resilience, brake/retarder display, managed plugin update behavior. |
 | 1.7.2 Beta | Dashboard sidebar and telemetry presentation refinements. |
-
-See [`docs/RELEASE_HISTORY.md`](docs/RELEASE_HISTORY.md) for the expanded summaries and limits on undocumented versions.
 
 ## Beta notice
 
