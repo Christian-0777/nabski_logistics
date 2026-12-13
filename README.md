@@ -2,14 +2,14 @@
 
 **Windows telemetry dashboard and delivery logbook for Euro Truck Simulator 2 and American Truck Simulator.**
 
-[![Current working-tree release](https://img.shields.io/badge/release-v2.5%20Beta-e05a98)](RELEASE_NOTES.md)
+[![Current working-tree release](https://img.shields.io/badge/release-v2.6%20Beta-e05a98)](RELEASE_NOTES.md)
 [![Status](https://img.shields.io/badge/status-beta-orange)](https://github.com/Christian-0777/nabski_logistics/releases)
 
-> **Project status: Beta / active development.** Current working-tree version: **NLSI Exclusive Logbook 2.5 Beta**. The build in this repository is not claimed to be published on GitHub.
+> **Project status: Beta / active development.** Current working-tree version: **NLSI Exclusive Logbook 2.6 Beta**. The build in this repository is not claimed to be published on GitHub.
 
 ## Download
 
-- **[Current 2.5 Beta build and package notes](RELEASE_NOTES.md)**
+- **[Current 2.6 Beta build and package notes](RELEASE_NOTES.md)**
 - [Latest verified published release](https://github.com/Christian-0777/nabski_logistics/releases/tag/v1.9.4-beta)
 - [View all published releases](https://github.com/Christian-0777/nabski_logistics/releases)
 - [Detailed release notes](RELEASE_NOTES.md)
@@ -69,10 +69,11 @@ Do not manually delete game plugin files or local application data unless the re
 
 ## Release summaries
 
-The following summaries describe changes recorded in the project's release documentation. All versions listed are **Beta**. Versions 1.9.0–1.9.4 are included from the release-note documents supplied for this README; their documentation does not by itself confirm publication on GitHub. See [RELEASE_NOTES.md](RELEASE_NOTES.md), the individual versioned notes in the repository, and the [official Releases page](https://github.com/Christian-0777/nabski_logistics/releases) for publication status and downloadable assets.
+The following summaries describe changes recorded in the project's release documentation. All versions listed are **Beta**. Versions 1.9.0–1.9.4 are included from the release-note documents supplied for this README; their documentation does not by itself confirm publication on GitHub. See [RELEASE_NOTES.md](RELEASE_NOTES.md) and the [official Releases page](https://github.com/Christian-0777/nabski_logistics/releases) for publication status and downloadable assets.
 
 | Version | Summary of documented changes |
 |---|---|
+| **2.6 Beta** | Migrates the production plugin to SCS SDK 1.17; removes the route-card ETA in favour of per-stop actual-time punctuality; adds a `FROM — [Origin City]` timetable row; shows signed punctuality in the Time Table arrival/departure columns; records a per-job event history in `.nlsi`; publishes refuel events; lists the active job's events in the Dashboard SUMMARY card; updates application/plugin metadata. |
 | **2.5 Beta** | Renders bus game time as `Weekday - HH:MM` from the in-game clock on the Dashboard route card and Completed Time Table; removes the Profile banner, avatar, profile images, Task History, and rank progression; shows the server-supplied `Level N: Title` identity line; updates application/plugin metadata. |
 | **2.3 Beta** | Clears stale active-job dashboard fields; retains and renders every recorded passenger-service stop; removes Completed Job PDF export; updates current application/plugin metadata. |
 | **1.9.4 Beta** | Migrates the Windows build and telemetry plugin to SCS SDK 1.16; retains the existing telemetry events and callback API; updates version metadata and release packaging. |
