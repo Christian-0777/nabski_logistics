@@ -2,15 +2,15 @@
 
 **Windows telemetry dashboard and delivery logbook for Euro Truck Simulator 2 and American Truck Simulator.**
 
-[![Current working-tree release](https://img.shields.io/badge/release-v2.6%20Beta-e05a98)](RELEASE_NOTES.md)
-[![Status](https://img.shields.io/badge/status-beta-orange)](https://github.com/Christian-0777/nabski_logistics/releases)
+[![Current working-tree release](https://img.shields.io/badge/release-v3.2-e05a98)](RELEASE_NOTES.md)
+[![Status](https://img.shields.io/badge/status-stable-brightgreen)](https://github.com/Christian-0777/nabski_logistics/releases)
 
-> **Project status: Beta / active development.** Current working-tree version: **NLSI Exclusive Logbook 2.6 Beta**. The build in this repository is not claimed to be published on GitHub.
+> **Project status: stable.** Current working-tree version: **NLSI Exclusive Logbook 3.2**. The build in this repository is not claimed to be published on GitHub.
 
 ## Download
 
-- **[Current 2.6 Beta build and package notes](RELEASE_NOTES.md)**
-- [Latest verified published release](https://github.com/Christian-0777/nabski_logistics/releases/tag/v1.9.4-beta)
+- **[Current 3.2 build and package notes](RELEASE_NOTES.md)**
+- [Latest verified published release](https://github.com/Christian-0777/nabski_logistics/releases/tag/v2.6-beta)
 - [View all published releases](https://github.com/Christian-0777/nabski_logistics/releases)
 - [Detailed release notes](RELEASE_NOTES.md)
 
@@ -34,14 +34,14 @@ These are the supported games documented for this project. Telemetry availabilit
 - Profile and VTC information where supported by the configured API.
 - Local records remain available when the remote API is unavailable.
 
-Feature availability changes between Beta versions. Refer to the release summaries below and the detailed release notes.
+Feature availability changes between versions. Refer to the release summaries below and the detailed release notes.
 
 ## Installation guide
 
 ### Fresh installation
 
 1. Open the official [GitHub Releases page](https://github.com/Christian-0777/nabski_logistics/releases).
-2. Select the release you want. The latest published release verified here is [v1.8.8 Beta](https://github.com/Christian-0777/nabski_logistics/releases/tag/v1.8.8-beta).
+2. Select the release you want. The latest published release verified here is [v2.6 Beta](https://github.com/Christian-0777/nabski_logistics/releases/tag/v2.6-beta).
 3. In the release's **Assets** section, download the versioned Windows installer (`.exe`).
 4. Close NLSI Exclusive Logbook and exit ETS2/ATS before installing. This helps avoid locked game-plugin files.
 5. Run the installer and follow its instructions. Review the installation directory and any game-plugin deployment locations shown by the installer.
@@ -69,10 +69,13 @@ Do not manually delete game plugin files or local application data unless the re
 
 ## Release summaries
 
-The following summaries describe changes recorded in the project's release documentation. All versions listed are **Beta**. Versions 1.9.0–1.9.4 are included from the release-note documents supplied for this README; their documentation does not by itself confirm publication on GitHub. See [RELEASE_NOTES.md](RELEASE_NOTES.md) and the [official Releases page](https://github.com/Christian-0777/nabski_logistics/releases) for publication status and downloadable assets.
+The following summaries describe changes recorded in the project's release documentation. Versions before 2.7 are **Beta**; 2.7 is the first stable release. Versions 1.9.0–1.9.4 are included from the release-note documents supplied for this README; their documentation does not by itself confirm publication on GitHub. See [RELEASE_NOTES.md](RELEASE_NOTES.md), the individual versioned notes in the repository, and the [official Releases page](https://github.com/Christian-0777/nabski_logistics/releases) for publication status and downloadable assets.
 
 | Version | Summary of documented changes |
 |---|---|
+| **3.2** | Improves Dashboard route-card timetable presentation with readable header styling and proper header fill; replaces the “AWAITING ACTUAL TIME” placeholder with “•••”; sorts Dashboard SUMMARY events newest first. |
+| **3.0** | Updates the application version to 3.0; displays the active passenger-service route as a timetable on the Dashboard, including the origin, stops, destination, planned arrival/departure, passenger counts, and punctuality status; records and displays job lifecycle and transport events in the SUMMARY card. |
+| **2.7** | Removes the Beta designation; sizes the route card to its content; records Job Taken, Ferry, Train, Toll, Refuelling, and Job Delivered from one shared lifecycle for every job type; detects refuelling as a session and publishes one event per completed fill; stamps events with a UTC instant rendered in Asia/Manila as `EVENT NAME - DAY | DD MMM YYYY | HH:mm`; reports origin boarding passengers in the `FROM` timetable row; stores a per-job event collection in `.nlsi` and shows it in completed-job details. |
 | **2.6 Beta** | Migrates the production plugin to SCS SDK 1.17; removes the route-card ETA in favour of per-stop actual-time punctuality; adds a `FROM — [Origin City]` timetable row; shows signed punctuality in the Time Table arrival/departure columns; records a per-job event history in `.nlsi`; publishes refuel events; lists the active job's events in the Dashboard SUMMARY card; updates application/plugin metadata. |
 | **2.5 Beta** | Renders bus game time as `Weekday - HH:MM` from the in-game clock on the Dashboard route card and Completed Time Table; removes the Profile banner, avatar, profile images, Task History, and rank progression; shows the server-supplied `Level N: Title` identity line; updates application/plugin metadata. |
 | **2.3 Beta** | Clears stale active-job dashboard fields; retains and renders every recorded passenger-service stop; removes Completed Job PDF export; updates current application/plugin metadata. |
@@ -134,4 +137,4 @@ Euro Truck Simulator 2, American Truck Simulator, SCS Software names, logos, and
 
 ---
 
-**NLSI Exclusive Logbook — Beta software.** Features, compatibility, and behavior may change between releases.
+**NLSI Exclusive Logbook 3.2 — Stable release line.** Features and compatibility remain subject to the version-specific release notes.
