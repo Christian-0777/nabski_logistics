@@ -91,15 +91,27 @@ See [v2.3 Beta release notes](docs/RELEASE-NOTES-v2.3-beta.md) and [installation
 
 ## Latest verified published release
 
-### v1.8.8 Beta
+### v3.2 (published 14 December 2026)
 
-- Unified application scrollbar styling.
-- Added authenticated, read-only monthly task retrieval from existing website task records.
-- Added current-month TASK progress and task history to Profile, ahead of RANK.
-- Preserved v1.8.7 job synchronization safeguards.
-- No database migration required; missing task rows are reported as not initialized.
+- Updates application and telemetry plugin metadata to 3.2.
+- Improves Dashboard route timetable header styling and cell alignment.
+- Displays `•••` when actual arrival or departure timing is not yet available.
+- Shows the latest active-job event first in the Dashboard Summary card.
+- Publishes the Windows installer, plugin archive, and `manifest.sha256` checksum manifest.
 
-[Release page](https://github.com/Christian-0777/nabski_logistics/releases/tag/v1.8.8-beta)
+[Release page](https://github.com/Christian-0777/nabski_logistics/releases/tag/v3.2)
+
+## Current working-tree version
+
+### v3.3 (not yet published)
+
+- Stores the game's source and destination city IDs on truck, car, and bus job records.
+- Records source/destination city IDs and names on ferry and train transport events.
+- Displays city-only origin and destination labels in FROM and TO.
+- Adds an additive API migration for job and transport city ID columns.
+- Updates application and telemetry plugin metadata to 3.3.
+
+This is the current working-tree version documented by the repository. It is not represented as a published GitHub release until a matching release is created.
 
 ## v1.9.4 Beta candidate
 
