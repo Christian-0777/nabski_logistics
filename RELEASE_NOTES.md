@@ -1,10 +1,60 @@
 # NLSI Exclusive Logbook — Release Notes Index
 
-This file is the top-level release index. Official release assets, when published, are available from [GitHub Releases](https://github.com/Christian-0777/nabski_logistics/releases).
+This file is the top-level release index. The detailed release summaries are maintained in [`docs/RELEASE_HISTORY.md`](docs/RELEASE_HISTORY.md), and official release assets are published on [GitHub Releases](https://github.com/Christian-0777/nabski_logistics/releases).
 
 ## Current working-tree release
 
-### v2.6 Beta
+### v3.3 (stable)
+
+- Stores the game's own source and destination city ids on every job record, for truck, car, and bus jobs.
+- Records source and destination city id and name metadata on ferry and train transport events.
+- Presents job origin and destination as city-only labels; country names are no longer rendered in FROM and TO.
+- Adds a SQLite-compatible additive API migration for job and transport city id columns.
+- Updates application and telemetry plugin metadata to 3.3.
+### v3.2 (stable)
+
+- Updates application and telemetry plugin metadata to 3.2.
+- Improves route timetable header styling and cell alignment.
+- Displays missing actual arrival and departure times as `•••`.
+- Shows the latest active-job event first in the dashboard Summary card.
+- Preserves existing `.nlsi` history and all previous release artifacts.
+
+### v3.1 (stable)
+
+- Corrects dashboard route row heights using each label's final wrapped width.
+- Recalculates route heights after route rendering and window resizing.
+- Uses the default Qt route-layout constraint for compact, scrollable itineraries.
+- Updates application and telemetry plugin metadata to 3.0.
+- Preserves existing `.nlsi` history and all previous release artifacts.
+
+### v2.9 (stable)
+
+- Formats bus punctuality differences in hours and remaining minutes in both route and completed-job displays.
+- Aligns dashboard origin, intermediate, and destination route rows using a shared Qt grid layout.
+- Updates application and telemetry plugin metadata to 2.9.
+- Preserves existing `.nlsi` history and all previous release artifacts.
+
+### v2.8 (stable)
+
+- Updates application and telemetry plugin metadata to 2.8.
+- Fixes event metadata leaking between snapshots, including refuel amounts being inherited by Job Delivered.
+- Keeps passenger-service route cards compact and content-sized.
+- Preserves existing `.nlsi` history and all previous release artifacts.
+
+### v2.7 (stable)
+
+- Removes the Beta designation. Application, production plugin, and installer report FileVersion `2.7.0.0` / ProductVersion `2.7`.
+- Sizes the passenger-service route card to its content: every stop renders at its natural height, with no unused space, clipping, overlap, or inner scrollbar.
+- Records `Job Taken`, `Ferry`, `Train`, `Toll`, `Refuelling`, and `Job Delivered` from one shared job lifecycle for every job type. Repeated telemetry or configuration refreshes never duplicate an event, and a cancelled or abandoned job never receives a delivery event.
+- Detects refuelling as a session: increases accumulate while the pump runs and exactly one event is published after the level settles, carrying the fill total and the instant of the final increase. Incomplete fills are discarded.
+- Stamps every event with the plugin's UTC instant and renders it as `EVENT NAME - DAY | DD MMM YYYY | HH:mm` in Asia/Manila (UTC+08:00), 24-hour, uppercase weekday and month, in both the Dashboard SUMMARY card and completed-job details.
+- Reports the passengers who boarded at the origin in the passenger-service Time Table `FROM` row, using the existing column layout, colours, and alignment.
+- Keeps a per-job event collection inside each `.nlsi` record, saved at delivery and restored in completed-job details. The change is additive: existing records load unchanged and history is never rewritten.
+- Packages the x64 dashboard, x64/x86 production plugins, required Qt runtime files, application resources, and managed-file manifest, and builds the 2.7 installer from that payload.
+
+See [v2.7 release notes](docs/RELEASE-NOTES-v2.7.md) and [installation notes](docs/INSTALLATION-v2.7.md). This working-tree build is not represented as a published GitHub release.
+
+### v2.6 Beta (previous working-tree release)
 
 - Migrates the production SCS telemetry plugin to SCS Telemetry SDK 1.17 for both supported architectures.
 - Removes the route-card ETA and reports per-stop actual-time punctuality in full game-minute deltas across midnight, weekday, and multi-day crossings.
@@ -16,7 +66,7 @@ This file is the top-level release index. Official release assets, when publishe
 - Updates application and production plugin metadata to FileVersion `2.6.0.0` / ProductVersion `2.6 Beta`.
 - Packages the x64 dashboard, x64/x86 production plugins, required Qt runtime files, and managed-file manifest.
 
-This is a working-tree Beta summary. It does not by itself confirm that a compiled installer or downloadable release asset has been published.
+See [v2.6 Beta release notes](docs/RELEASE-NOTES-v2.6-beta.md) and [installation notes](docs/INSTALLATION-v2.6-beta.md). This working-tree build is not represented as a published GitHub release.
 
 ### v2.5 Beta (previous working-tree release)
 
@@ -27,6 +77,8 @@ This is a working-tree Beta summary. It does not by itself confirm that a compil
 - Updates application and production plugin metadata to FileVersion `2.5.0.0` / ProductVersion `2.5 Beta`.
 - Packages the x64 dashboard, x64/x86 production plugins, required Qt runtime files, and managed-file manifest.
 
+See [v2.5 Beta release notes](docs/RELEASE-NOTES-v2.5-beta.md) and [installation notes](docs/INSTALLATION-v2.5-beta.md). This working-tree build is not represented as a published GitHub release.
+
 ### v2.3 Beta (previous working-tree release)
 
 - Clears all current-job dashboard fields when no active job remains, without removing completed records or XP.
@@ -34,6 +86,8 @@ This is a working-tree Beta summary. It does not by itself confirm that a compil
 - Removes PDF export and its now-exclusive report-generation helper.
 - Updates application and production plugin metadata to FileVersion `2.3.0.0` / ProductVersion `2.3 Beta`.
 - Packages the x64 dashboard, x64/x86 production plugins, required Qt runtime files, and managed-file manifest.
+
+See [v2.3 Beta release notes](docs/RELEASE-NOTES-v2.3-beta.md) and [installation notes](docs/INSTALLATION-v2.3-beta.md). This working-tree build is not represented as a published GitHub release.
 
 ## Latest verified published release
 
@@ -54,7 +108,7 @@ This is a working-tree Beta summary. It does not by itself confirm that a compil
 - Updates application, plugin, and installer version metadata to 1.9.4.0 / 1.9.4 Beta.
 - Adds a release pipeline for x64 and x86 plugin builds, Qt runtime deployment, and the matching Qt 6.12 WebP image-format plugin.
 
-This candidate is not identified as a published GitHub release by the available documentation.
+See [v1.9.4 Beta release notes](docs/RELEASE-NOTES-v1.9.4-beta.md) and [installation notes](docs/INSTALLATION-v1.9.4-beta.md). This candidate is not identified as a published GitHub release by this documentation.
 
 ## v1.9.5 Beta candidate
 
@@ -109,6 +163,8 @@ This candidate is not identified as a published GitHub release.
 | 1.7.4 Beta | Preferences, encrypted DPAPI profile storage, centralized display conversions, PDF reporting. |
 | 1.7.3 Beta | Telemetry provider stability, active-job field resilience, brake/retarder display, managed plugin update behavior. |
 | 1.7.2 Beta | Dashboard sidebar and telemetry presentation refinements. |
+
+See [`docs/RELEASE_HISTORY.md`](docs/RELEASE_HISTORY.md) for the expanded summaries and limits on undocumented versions.
 
 ## Beta notice
 
