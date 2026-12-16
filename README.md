@@ -10,7 +10,7 @@
 ## Download
 
 - **[Current 3.3 build and package notes](RELEASE_NOTES.md)**
-- [Latest verified published release](https://github.com/Christian-0777/nabski_logistics/releases/tag/v1.9.4-beta)
+- [Latest verified published release](https://github.com/Christian-0777/nabski_logistics/releases/tag/v3.2)
 - [View all published releases](https://github.com/Christian-0777/nabski_logistics/releases)
 - [Detailed release notes](RELEASE_NOTES.md)
 
@@ -41,7 +41,7 @@ Feature availability changes between Beta versions. Refer to the release summari
 ### Fresh installation
 
 1. Open the official [GitHub Releases page](https://github.com/Christian-0777/nabski_logistics/releases).
-2. Select the release you want. The latest published release verified here is [v1.8.8 Beta](https://github.com/Christian-0777/nabski_logistics/releases/tag/v1.8.8-beta).
+2. Select the release you want. The latest published release verified here is [v3.2](https://github.com/Christian-0777/nabski_logistics/releases/tag/v3.2).
 3. In the release's **Assets** section, download the versioned Windows installer (`.exe`).
 4. Close NLSI Exclusive Logbook and exit ETS2/ATS before installing. This helps avoid locked game-plugin files.
 5. Run the installer and follow its instructions. Review the installation directory and any game-plugin deployment locations shown by the installer.
@@ -73,6 +73,9 @@ The following summaries describe changes recorded in the project's release docum
 
 | Version | Summary of documented changes |
 |---|---|
+| **3.3 (working tree)** | Stores game-provided origin and destination city IDs on truck, car, and bus job records; records city IDs and names on ferry/train events; displays city-only FROM/TO labels; adds an additive API migration for job and transport city IDs; updates application and telemetry-plugin metadata to 3.3. Not yet published as a GitHub release. |
+| **3.2** | Improves Dashboard route timetable readability, header contrast, and cell alignment; displays `•••` for unavailable actual arrival/departure times; shows the latest active-job event first in the Summary card; updates application and telemetry-plugin metadata to 3.2. Published on GitHub Releases. |
+| **3.1** | Corrects Dashboard route-row sizing using each label's final wrapped width; recalculates row heights after rendering and window resizing; improves compact, scrollable itinerary layout; preserves existing `.nlsi` history and prior release artifacts. |
 | **2.7** | Removes the Beta designation; sizes the route card to its content; records Job Taken, Ferry, Train, Toll, Refuelling, and Job Delivered from one shared lifecycle for every job type; detects refuelling as a session and publishes one event per completed fill; stamps events with a UTC instant rendered in Asia/Manila as `EVENT NAME - DAY \| DD MMM YYYY \| HH:mm`; reports origin boarding passengers in the `FROM` timetable row; stores a per-job event collection in `.nlsi` and shows it in completed-job details. |
 | **2.6 Beta** | Migrates the production plugin to SCS SDK 1.17; removes the route-card ETA in favour of per-stop actual-time punctuality; adds a `FROM — [Origin City]` timetable row; shows signed punctuality in the Time Table arrival/departure columns; records a per-job event history in `.nlsi`; publishes refuel events; lists the active job's events in the Dashboard SUMMARY card; updates application/plugin metadata. |
 | **2.5 Beta** | Renders bus game time as `Weekday - HH:MM` from the in-game clock on the Dashboard route card and Completed Time Table; removes the Profile banner, avatar, profile images, Task History, and rank progression; shows the server-supplied `Level N: Title` identity line; updates application/plugin metadata. |
