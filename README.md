@@ -63,6 +63,7 @@ Do not manually delete game plugin files or local application data unless the re
 ### Troubleshooting
 
 - **No telemetry:** Confirm that the game is supported, the correct application release is installed, and its telemetry plugin was deployed as instructed.
+- **Application not working or still waiting for telemetry data:** Close NLSI Exclusive Logbook and ETS2/ATS. Open the application installation folder at `C:\Program Files\NLSI Exclusive Logbook\plugin`, then replace the existing plugin file(s) with the correct plugin from the installer or the matching release package. Use the plugin that matches your game and installation architecture. After replacing the plugin, restart the game and the application.
 - **Installer cannot update a plugin:** Exit the game and application, then retry the installer.
 - **Account synchronization unavailable:** Check the configured API connection and account authentication. Local telemetry and local job history are separate from remote API availability.
 - **Requesting support:** Include the application version and a concise description. Remove API keys, passwords, tokens, personal information, and private local-record data from logs or screenshots.
