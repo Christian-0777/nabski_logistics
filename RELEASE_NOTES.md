@@ -4,6 +4,14 @@ This file is the top-level release index. The detailed release summaries are mai
 
 ## Current working-tree release
 
+### v3.4 (stable)
+
+- Records the game's own SDK 1.17 cargo, source company, and destination company ids on every job record, for truck, car, and bus jobs.
+- Carries the three identifiers through the telemetry plugin, `.nlsi` job records, desktop history merge, job sync requests, API job responses, and dedicated nullable `jobs` columns; unavailable incoming ids never erase previously recorded values.
+- Adds the additive API migration `008_job_cargo_company_ids.sql`, ordered after `006_job_city_ids.sql` and `007_location_lookup.sql`, with guarded backfill from verified `job_details` values.
+- Reveals passenger counts on the live Route Card only after a matching `stop_reached` event, and formats arrival/departure weekdays as three-letter uppercase abbreviations (`MON - 08:30`).
+- Updates application and telemetry plugin metadata to 3.4.
+
 ### v3.3 (stable)
 
 - Stores the game's own source and destination city ids on every job record, for truck, car, and bus jobs.
@@ -11,6 +19,7 @@ This file is the top-level release index. The detailed release summaries are mai
 - Presents job origin and destination as city-only labels; country names are no longer rendered in FROM and TO.
 - Adds a SQLite-compatible additive API migration for job and transport city id columns.
 - Updates application and telemetry plugin metadata to 3.3.
+
 ### v3.2 (stable)
 
 - Updates application and telemetry plugin metadata to 3.2.
@@ -91,27 +100,15 @@ See [v2.3 Beta release notes](docs/RELEASE-NOTES-v2.3-beta.md) and [installation
 
 ## Latest verified published release
 
-### v3.2 (published 14 December 2026)
+### v1.8.8 Beta
 
-- Updates application and telemetry plugin metadata to 3.2.
-- Improves Dashboard route timetable header styling and cell alignment.
-- Displays `•••` when actual arrival or departure timing is not yet available.
-- Shows the latest active-job event first in the Dashboard Summary card.
-- Publishes the Windows installer, plugin archive, and `manifest.sha256` checksum manifest.
+- Unified application scrollbar styling.
+- Added authenticated, read-only monthly task retrieval from existing website task records.
+- Added current-month TASK progress and task history to Profile, ahead of RANK.
+- Preserved v1.8.7 job synchronization safeguards.
+- No database migration required; missing task rows are reported as not initialized.
 
-[Release page](https://github.com/Christian-0777/nabski_logistics/releases/tag/v3.2)
-
-## Current working-tree version
-
-### v3.3 (not yet published)
-
-- Stores the game's source and destination city IDs on truck, car, and bus job records.
-- Records source/destination city IDs and names on ferry and train transport events.
-- Displays city-only origin and destination labels in FROM and TO.
-- Adds an additive API migration for job and transport city ID columns.
-- Updates application and telemetry plugin metadata to 3.3.
-
-This is the current working-tree version documented by the repository. It is not represented as a published GitHub release until a matching release is created.
+[Release page](https://github.com/Christian-0777/nabski_logistics/releases/tag/v1.8.8-beta)
 
 ## v1.9.4 Beta candidate
 
