@@ -4,6 +4,13 @@ This file is the top-level release index. The detailed release summaries are mai
 
 ## Current working-tree release
 
+### v3.5 (stable)
+
+- Displays planned boarding passengers on the live bus timetable's FROM row, including when timetable times are unavailable.
+- Collects trailer body, chassis, and wheel wear from their SDK 1.17 channels and stores the valid arithmetic-mean damage in completed `.nlsi` records.
+- Carries trailer damage through the existing job-sync payload and API retrieval; adds optional typed API columns through the additive `010_trailer_damage.sql` migration.
+- Updates application, telemetry plugin, installer, and package metadata to 3.5 while retaining the existing 3.4 upgrade path.
+
 ### v3.4 (stable)
 
 - Records the game's own SDK 1.17 cargo, source company, and destination company ids on every job record, for truck, car, and bus jobs.
@@ -19,7 +26,6 @@ This file is the top-level release index. The detailed release summaries are mai
 - Presents job origin and destination as city-only labels; country names are no longer rendered in FROM and TO.
 - Adds a SQLite-compatible additive API migration for job and transport city id columns.
 - Updates application and telemetry plugin metadata to 3.3.
-
 ### v3.2 (stable)
 
 - Updates application and telemetry plugin metadata to 3.2.
