@@ -4,6 +4,17 @@ This file is the top-level release index. The detailed release summaries are mai
 
 ## Current working-tree release
 
+### v3.6 (stable)
+
+- Captures engine, transmission, cabin, chassis, and wheel wear independently.
+- Tracks cargo damage per attached trailer index, keeps identity and sparse indices, and clears stale values on detach or replacement.
+- Persists and displays the telemetry in completed truck jobs, and synchronizes it through the desktop/API JSON path.
+- Adds optional typed API columns through the additive `011_job_vehicle_and_trailer_cargo_damage.sql` migration; JSON sync remains supported without it.
+- Updates application, telemetry plugin, installer, and package metadata to 3.6 while retaining the existing 3.5 upgrade path.
+
+See [v3.6 release notes](docs/RELEASE-NOTES-v3.6.md) and
+[installation notes](docs/INSTALLATION-v3.6.md).
+
 ### v3.5 (stable)
 
 - Displays planned boarding passengers on the live bus timetable's FROM row, including when timetable times are unavailable.
