@@ -2,15 +2,15 @@
 
 **Windows telemetry dashboard and delivery logbook for Euro Truck Simulator 2 and American Truck Simulator.**
 
-[![Current working-tree release](https://img.shields.io/badge/release-v3.5-e05a98)](RELEASE_NOTES.md)
+[![Current working-tree release](https://img.shields.io/badge/release-v3.6-e05a98)](RELEASE_NOTES.md)
 [![Status](https://img.shields.io/badge/status-stable-brightgreen)](https://github.com/Christian-0777/nabski_logistics/releases)
 
-> **Project status: stable.** Current working-tree version: **NLSI Exclusive Logbook 3.5**. The build in this repository is not claimed to be published on GitHub.
+> **Project status: stable.** Current working-tree version: **NLSI Exclusive Logbook 3.6**. The build in this repository is not claimed to be published on GitHub.
 
 ## Download
 
-- **[Current 3.5 build and package notes](RELEASE_NOTES.md)**
-- [Latest verified published release](https://github.com/Christian-0777/nabski_logistics/releases/tag/v1.8.8-beta)
+- **[Current 3.6 build and package notes](RELEASE_NOTES.md)**
+- [Latest verified published release](https://github.com/Christian-0777/nabski_logistics/releases/tag/v1.9.4-beta)
 - [View all published releases](https://github.com/Christian-0777/nabski_logistics/releases)
 - [Detailed release notes](RELEASE_NOTES.md)
 
@@ -28,6 +28,7 @@ These are the supported games documented for this project. Telemetry availabilit
 
 - Dashboard for available vehicle, driving, navigation, and job telemetry.
 - Current-job information and completed-job history.
+- Independent five-part truck wear and per-trailer cargo-damage history for truck jobs.
 - Local delivery/session records in the application's `.nlsi` format.
 - Local communication between the game telemetry plugin and desktop application.
 - Optional authenticated NLSI VTC profile and job synchronization when configured.
@@ -73,12 +74,7 @@ The following summaries describe changes recorded in the project's release docum
 
 | Version | Summary of documented changes |
 |---|---|
-| **3.5** | Adds planned boarding-passenger display to the live bus timetable FROM row; records average trailer body, chassis, and wheel damage; synchronizes trailer damage through the API using the additive `010_trailer_damage.sql` migration; updates application, plugin, installer, and package metadata. |
-| **3.4** | Records and synchronizes SDK cargo, source-company, and destination-company identifiers for truck, car, and bus jobs; adds nullable job columns and guarded backfill; reveals passenger counts after matching stop events; standardizes timetable weekdays. |
-| **3.3** | Stores source/destination city identifiers for all job types; adds city metadata to ferry and train events; uses city-only FROM/TO labels; adds an additive API migration. |
-| **3.2** | Refines timetable layout, missing actual-time display, and active-job event ordering; updates application and plugin metadata. |
-| **3.1** | Fixes dashboard route-row sizing using final wrapped widths and recalculates heights after rendering and resizing. |
-| **2.9** | Removes the Beta designation; sizes the route card to its content; records Job Taken, Ferry, Train, Toll, Refuelling, and Job Delivered from one shared lifecycle for every job type; detects refuelling as a session and publishes one event per completed fill; stamps events with a UTC instant rendered in Asia/Manila as `EVENT NAME - DAY \| DD MMM YYYY \| HH:mm`; reports origin boarding passengers in the `FROM` timetable row; stores a per-job event collection in `.nlsi` and shows it in completed-job details. |
+| **2.7** | Removes the Beta designation; sizes the route card to its content; records Job Taken, Ferry, Train, Toll, Refuelling, and Job Delivered from one shared lifecycle for every job type; detects refuelling as a session and publishes one event per completed fill; stamps events with a UTC instant rendered in Asia/Manila as `EVENT NAME - DAY \| DD MMM YYYY \| HH:mm`; reports origin boarding passengers in the `FROM` timetable row; stores a per-job event collection in `.nlsi` and shows it in completed-job details. |
 | **2.6 Beta** | Migrates the production plugin to SCS SDK 1.17; removes the route-card ETA in favour of per-stop actual-time punctuality; adds a `FROM — [Origin City]` timetable row; shows signed punctuality in the Time Table arrival/departure columns; records a per-job event history in `.nlsi`; publishes refuel events; lists the active job's events in the Dashboard SUMMARY card; updates application/plugin metadata. |
 | **2.5 Beta** | Renders bus game time as `Weekday - HH:MM` from the in-game clock on the Dashboard route card and Completed Time Table; removes the Profile banner, avatar, profile images, Task History, and rank progression; shows the server-supplied `Level N: Title` identity line; updates application/plugin metadata. |
 | **2.3 Beta** | Clears stale active-job dashboard fields; retains and renders every recorded passenger-service stop; removes Completed Job PDF export; updates current application/plugin metadata. |
