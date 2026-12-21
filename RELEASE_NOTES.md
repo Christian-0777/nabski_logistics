@@ -4,6 +4,13 @@ This file is the top-level release index. The detailed release summaries are mai
 
 ## Current working-tree release
 
+### v3.7 (stable)
+
+- Fixes duplicate job-summary event entries caused by repeated telemetry updates or event refreshes; event deduplication applies consistently to truck, bus, and car jobs.
+- Captures cargo mass from the SCS `cargo.mass` telemetry attribute and persists the cargo weight with the job record.
+- Includes the recorded cargo weight in the desktop job-sync payload and sends it through the NLSI API job synchronization path.
+- Updates the application, production telemetry plugin, and release package metadata to 3.7.
+
 ### v3.6 (stable)
 
 - Captures engine, transmission, cabin, chassis, and wheel wear independently.
