@@ -3,13 +3,14 @@
 **Windows telemetry dashboard and delivery logbook for Euro Truck Simulator 2 and American Truck Simulator.**
 
 [![Development target](https://img.shields.io/badge/development-v4.0-e05a98)](RELEASE_NOTES.md)
-[![Status](https://img.shields.io/badge/status-stable-brightgreen)](https://github.com/Christian-0777/nabski_logistics/releases)
+[![Status](https://img.shields.io/badge/status-development-yellow)](https://github.com/Christian-0777/nabski_logistics/releases)
 
 > **Project status: active development.** The next documented target is **NLSI Exclusive Logbook 4.0**. Its scope is documented below, but the 4.0 implementation, build, and release are not represented as completed or published until verified.
 
 ## Download
 
 - **[Current 3.7 build and package notes](RELEASE_NOTES.md)**
+- [NLSI Logbook 4.0 development release notes](docs/RELEASE-NOTES-v4.0.md)
 - [Latest verified published release](https://github.com/Christian-0777/nabski_logistics/releases/tag/v1.9.4-beta)
 - [View all published releases](https://github.com/Christian-0777/nabski_logistics/releases)
 - [Detailed release notes](RELEASE_NOTES.md)
@@ -76,7 +77,7 @@ The following summaries distinguish confirmed historical documentation from plan
 
 | Version | Summary of documented changes |
 |---|---|
-| **4.0 (development scope)** | Targets preservation of indexed trailer license-plate country IDs through local records and API synchronization, and reliable delivery, ingestion, persistence, and live Dashboard SUMMARY rendering of consecutive damage events. These changes are pending implementation and verification. |\n| **3.7** | Prevents duplicate Dashboard SUMMARY job-event entries across truck, bus, and car jobs; records cargo mass from `cargo.mass` and includes cargo weight in completed job records and NLSI API synchronization; updates application, telemetry plugin, and release package metadata to 3.7. |
+| **4.0 (development scope)** | [Draft release notes](docs/RELEASE-NOTES-v4.0.md). Targets preservation of indexed trailer license-plate country IDs through local records and API synchronization, and reliable delivery, ingestion, persistence, and live Dashboard SUMMARY rendering of consecutive damage events. These changes are pending implementation and verification. |\n| **3.7** | Prevents duplicate Dashboard SUMMARY job-event entries across truck, bus, and car jobs; records cargo mass from `cargo.mass` and includes cargo weight in completed job records and NLSI API synchronization; updates application, telemetry plugin, and release package metadata to 3.7. |
 | **2.7** | Removes the Beta designation; sizes the route card to its content; records Job Taken, Ferry, Train, Toll, Refuelling, and Job Delivered from one shared lifecycle for every job type; detects refuelling as a session and publishes one event per completed fill; stamps events with a UTC instant rendered in Asia/Manila as `EVENT NAME - DAY \| DD MMM YYYY \| HH:mm`; reports origin boarding passengers in the `FROM` timetable row; stores a per-job event collection in `.nlsi` and shows it in completed-job details. |
 | **2.6 Beta** | Migrates the production plugin to SCS SDK 1.17; removes the route-card ETA in favour of per-stop actual-time punctuality; adds a `FROM — [Origin City]` timetable row; shows signed punctuality in the Time Table arrival/departure columns; records a per-job event history in `.nlsi`; publishes refuel events; lists the active job's events in the Dashboard SUMMARY card; updates application/plugin metadata. |
 | **2.5 Beta** | Renders bus game time as `Weekday - HH:MM` from the in-game clock on the Dashboard route card and Completed Time Table; removes the Profile banner, avatar, profile images, Task History, and rank progression; shows the server-supplied `Level N: Title` identity line; updates application/plugin metadata. |
