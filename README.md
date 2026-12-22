@@ -2,10 +2,10 @@
 
 **Windows telemetry dashboard and delivery logbook for Euro Truck Simulator 2 and American Truck Simulator.**
 
-[![Current working-tree release](https://img.shields.io/badge/release-v3.7-e05a98)](RELEASE_NOTES.md)
+[![Development target](https://img.shields.io/badge/development-v4.0-e05a98)](RELEASE_NOTES.md)
 [![Status](https://img.shields.io/badge/status-stable-brightgreen)](https://github.com/Christian-0777/nabski_logistics/releases)
 
-> **Project status: stable.** Current working-tree version: **NLSI Exclusive Logbook 3.7**. The build in this repository is not claimed to be published on GitHub.
+> **Project status: active development.** The next documented target is **NLSI Exclusive Logbook 4.0**. Its scope is documented below, but the 4.0 implementation, build, and release are not represented as completed or published until verified.
 
 ## Download
 
@@ -37,7 +37,7 @@ These are the supported games documented for this project. Telemetry availabilit
 - Profile and VTC information where supported by the configured API.
 - Local records remain available when the remote API is unavailable.
 
-Feature availability changes between releases. Refer to the release summaries below and the detailed release notes.
+Feature availability changes between releases. The v4.0 entry below describes development scope, not verified shipped functionality. Refer to the release summaries and detailed release notes for confirmed changes.
 
 ## Installation guide
 
@@ -72,11 +72,11 @@ Do not manually delete game plugin files or local application data unless the re
 
 ## Release summaries
 
-The following summaries describe changes recorded in the project's release documentation. Versions before 2.7 are **Beta**; 2.7 is the first stable release. Versions 1.9.0–1.9.4 are included from the release-note documents supplied for this README; their documentation does not by itself confirm publication on GitHub. See [RELEASE_NOTES.md](RELEASE_NOTES.md), the individual versioned notes in the repository, and the [official Releases page](https://github.com/Christian-0777/nabski_logistics/releases) for publication status and downloadable assets.
+The following summaries distinguish confirmed historical documentation from planned work. The v4.0 entry is a development scope and must not be treated as a completed release. Versions before 2.7 are **Beta**; 2.7 is the first stable release. Versions 1.9.0–1.9.4 are included from the release-note documents supplied for this README; their documentation does not by itself confirm publication on GitHub. See [RELEASE_NOTES.md](RELEASE_NOTES.md), the individual versioned notes in the repository, and the [official Releases page](https://github.com/Christian-0777/nabski_logistics/releases) for publication status and downloadable assets.
 
 | Version | Summary of documented changes |
 |---|---|
-| **3.7** | Prevents duplicate Dashboard SUMMARY job-event entries across truck, bus, and car jobs; records cargo mass from `cargo.mass` and includes cargo weight in completed job records and NLSI API synchronization; updates application, telemetry plugin, and release package metadata to 3.7. |
+| **4.0 (development scope)** | Targets preservation of indexed trailer license-plate country IDs through local records and API synchronization, and reliable delivery, ingestion, persistence, and live Dashboard SUMMARY rendering of consecutive damage events. These changes are pending implementation and verification. |\n| **3.7** | Prevents duplicate Dashboard SUMMARY job-event entries across truck, bus, and car jobs; records cargo mass from `cargo.mass` and includes cargo weight in completed job records and NLSI API synchronization; updates application, telemetry plugin, and release package metadata to 3.7. |
 | **2.7** | Removes the Beta designation; sizes the route card to its content; records Job Taken, Ferry, Train, Toll, Refuelling, and Job Delivered from one shared lifecycle for every job type; detects refuelling as a session and publishes one event per completed fill; stamps events with a UTC instant rendered in Asia/Manila as `EVENT NAME - DAY \| DD MMM YYYY \| HH:mm`; reports origin boarding passengers in the `FROM` timetable row; stores a per-job event collection in `.nlsi` and shows it in completed-job details. |
 | **2.6 Beta** | Migrates the production plugin to SCS SDK 1.17; removes the route-card ETA in favour of per-stop actual-time punctuality; adds a `FROM — [Origin City]` timetable row; shows signed punctuality in the Time Table arrival/departure columns; records a per-job event history in `.nlsi`; publishes refuel events; lists the active job's events in the Dashboard SUMMARY card; updates application/plugin metadata. |
 | **2.5 Beta** | Renders bus game time as `Weekday - HH:MM` from the in-game clock on the Dashboard route card and Completed Time Table; removes the Profile banner, avatar, profile images, Task History, and rank progression; shows the server-supplied `Level N: Title` identity line; updates application/plugin metadata. |
