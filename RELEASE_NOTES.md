@@ -1,6 +1,22 @@
 # NLSI Exclusive Logbook — Release Notes Index
 
-This file is the top-level release index. The detailed release summaries are maintained in [`docs/RELEASE_HISTORY.md`](docs/RELEASE_HISTORY.md), and official release assets are published on [GitHub Releases](https://github.com/Christian-0777/nabski_logistics/releases).
+This file is the top-level release index. The detailed release summaries are maintained in [`docs/RELEASE_HISTORY.md`](docs/RELEASE_HISTORY.md), and official release assets are published on [GitHub Releases](https://github.com/Christian-0777/nabski_logistics/releases). The v4.0 section below is a development-scope draft, not confirmation that implementation, tests, builds, or release packaging are complete.
+
+## v4.0 development scope — draft, not yet verified
+
+The following items describe the intended 4.0 work based on the current development requirements. They are not release claims. Promote this section to final release notes only after the source changes, tests, application/DLL builds, payload, and installer have been verified.
+
+- Preserve each attached trailer's license plate country ID in its indexed trailer record, including multi-trailer configurations.
+- Trace and correct any application or API field filtering that removes indexed trailer country IDs between SCS telemetry, local job records, synchronization payloads, API validation, and database persistence.
+- Correct the damage-event delivery and dashboard rendering path so consecutive vehicle, trailer, and cargo damage events are not overwritten or omitted before appearing in the Dashboard SUMMARY card.
+- Preserve unique event IDs, sequence numbers, timestamps, event ordering, and duplicate protection across telemetry delivery, job-history ingestion, local persistence, and API synchronization.
+- Keep existing damage metadata in backend records while retaining the established human-readable event presentation in the dashboard.
+- Preserve existing truck, car, and coach/bus job functionality and backward compatibility with older job records and payloads.
+- Target a version 4.0 application, telemetry plugin DLL, complete payload, and installer after successful build and packaging validation.
+
+### Verification status
+
+Implementation status: not established by this documentation update. Automated test results, live-game validation, API/database verification, build results, installer validation, and checksum results must be added only after they have actually been completed.
 
 ## Current working-tree release
 
