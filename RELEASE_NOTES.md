@@ -1,6 +1,6 @@
 # NLSI Exclusive Logbook — Release Notes Index
 
-This file is the top-level release index. The detailed release summaries are maintained in [`docs/RELEASE_HISTORY.md`](docs/RELEASE_HISTORY.md), and official release assets are published on [GitHub Releases](https://github.com/Christian-0777/nabski_logistics/releases). The v4.0 section below is a development-scope draft, not confirmation that implementation, tests, builds, or release packaging are complete.
+This file is the top-level release index. The detailed release summaries are maintained in [`docs/RELEASE_HISTORY.md`](docs/RELEASE_HISTORY.md), and official release assets are published on [GitHub Releases](https://github.com/Christian-0777/nabski_logistics/releases). The [v4.0 detailed notes](docs/RELEASE-NOTES-v4.0.md) and section below are a development-scope draft, not confirmation that implementation, tests, builds, or release packaging are complete.
 
 ## v4.0 development scope — draft, not yet verified
 
